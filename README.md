@@ -4,7 +4,15 @@
 
 **[进入讨论区](https://github.com/TerryHank/tiny-automation-lab/discussions)　·　[发起新话题](https://github.com/TerryHank/tiny-automation-lab/discussions/new/choose)**
 
-## 先动手，再讨论
+## 两个可以直接验证的小问题
+
+**拼豆要备多少颗？** [点开 29 × 29 格的小鸟](https://terryhank-studio.tender-mole-7796.chatgpt.site/#one-yuan)，分别点 F11 和 A20。一个色号用了 148 颗，另一个用了 132 颗。再看[完整图纸](https://terryhank-studio.tender-mole-7796.chatgpt.site/bird-sheet.png)，把斜角接触的格子当作没连上，三颗小星星里有几颗能跟小鸟连成一整块？
+
+**像素都一样，为什么一张照片能上传，另一张超大小？** [切换蓝底和白底示例](https://terryhank-studio.tender-mole-7796.chatgpt.site/#photos)，把两份 JPG 下载到本地，查看实际字节数。两张都是 295 × 413 像素。示例同时换了底色和压缩设置，大小差异不能只归因于换底。
+
+两个样例都可免费试。想用自己的图在电脑上操作，可看[离线版和定制服务的交付说明](https://github.com/TerryHank/tiny-automation-lab/discussions/4)。这里只讨论操作和结果，不用发送个人照片。
+
+## 其他实验
 
 | 你遇到的问题 | 动手试一试 | 可以聊什么 |
 | --- | --- | --- |
