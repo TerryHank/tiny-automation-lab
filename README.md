@@ -4,9 +4,11 @@
 
 **[进入讨论区](https://github.com/TerryHank/tiny-automation-lab/discussions)　·　[发起新话题](https://github.com/TerryHank/tiny-automation-lab/discussions/new/choose)**
 
-## 两个可以直接验证的小问题
+## 动手试试
 
 **拼豆要备多少颗？** [点开 29 × 29 格的小鸟](https://terryhank-studio.tender-mole-7796.chatgpt.site/#one-yuan)，分别点 F11 和 A20。一个色号用了 148 颗，另一个用了 132 颗。再看[完整图纸](https://terryhank-studio.tender-mole-7796.chatgpt.site/bird-sheet.png)，把斜角接触的格子当作没连上，三颗小星星里有几颗能跟小鸟连成一整块？
+
+**为什么越拼越偏？** [下载两张免费 A4 小鸟图纸](./paper-fit/)试量。29 根柱子只有 28 段间距。如果第一根对准了，纸却缩小了 4%，到最后一根会差多少？
 
 **像素都一样，为什么一张照片能上传，另一张超大小？** [切换蓝底和白底示例](https://terryhank-studio.tender-mole-7796.chatgpt.site/#photos)，把两份 JPG 下载到本地，查看实际字节数。两张都是 295 × 413 像素。示例同时换了底色和压缩设置，大小差异不能只归因于换底。
 
