@@ -32,4 +32,4 @@
 
 [讨论区](https://github.com/TerryHank/tiny-automation-lab/discussions)欢迎分享虚构例子，例如两个编号恰好都有一份同名的报价单，该如何保留它们？不要上传客户原件或个人资料。
 
-这份示例由我做的「分页匣」导出，网页和示例制作有 AI 辅助。练习和样本免费。[工具说明页](https://magpieusercontent.com/a/5jwet4b3rnj2vnxo)列有 1 元电脑离线版。它按清单分卷，不做 OCR，也不从正文提取姓名。
+这份示例由我做的「分页匣」导出，网页和示例制作有 AI 辅助。练习和样本免费。[看分页匣的四列清单和输出样张](https://yiyegongju.pages.dev/tools/splitdoc/)，也可从[备用目录](https://magpieusercontent.com/a/5jwet4b3rnj2vnxo)找到 1 元电脑离线版。它按清单分卷，不做 OCR，也不从正文提取姓名。
