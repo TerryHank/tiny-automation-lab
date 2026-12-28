@@ -2,7 +2,7 @@
 
 一张图用了 10 种颜色、417 颗豆。8 人每人做一份，共 **3,336 颗**。照着 10 种颜色各买一包，可能一边买多，一边还缺料。
 
-**[用豆量单随身版免费试算](https://magpieusercontent.com/a/pomljf3aa44mpo43) · [看 22 秒演示](https://www.bilibili.com/video/BV1Em2pzYEJe/)**
+**[用豆量单随身版免费试算](https://yiyegongju.pages.dev/beads/) · [备用入口](https://magpieusercontent.com/a/pomljf3aa44mpo43) · [看 22 秒演示](https://www.bilibili.com/video/BV1Em2pzYEJe/)**
 
 先把 F11 的库存改成 **183**，再改成 **184**。每包 500 颗，原本两包还差 1 颗，现在刚刚够。选「小芽鸟 · 10 色课堂算例」可以检查完整清单，拿料时按色号打勾。这个网页可直接输入自己的数，刷新后不保留。网页内另有付费电脑版说明，复核本例无需购买。
 
