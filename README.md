@@ -8,6 +8,8 @@
 
 **拼豆要备多少颗？** [点开 29 × 29 格的小鸟](https://terryhank-studio.tender-mole-7796.chatgpt.site/#one-yuan)，分别点 F11 和 A20。一个色号用了 148 颗，另一个用了 132 颗。再看[完整图纸](https://terryhank-studio.tender-mole-7796.chatgpt.site/bird-sheet.png)，把斜角接触的格子当作没连上，三颗小星星里有几颗能跟小鸟连成一整块？
 
+**库存差一颗，为什么会多买一包？** 八个人做同一张图，深色轮廓共需 1,184 颗。打开[免费备料计算器](https://magpieusercontent.com/a/pomljf3aa44mpo43)，把手头的 183 改成 184，再用[逐色表格](./bead-class/)核对答案。示例可替换为自己的库存，无需登录。也可以[看 22 秒演示](https://www.bilibili.com/video/BV1Em2pzYEJe/)。
+
 **为什么越拼越偏？** [下载两张免费 A4 小鸟图纸](./paper-fit/)试量。29 根柱子只有 28 段间距。如果第一根对准了，纸却缩小了 4%，到最后一根会差多少？
 
 **像素都一样，为什么一张照片能上传，另一张超大小？** [切换蓝底和白底示例](https://terryhank-studio.tender-mole-7796.chatgpt.site/#photos)，把两份 JPG 下载到本地，查看实际字节数。两张都是 295 × 413 像素。示例同时换了底色和压缩设置，大小差异不能只归因于换底。
