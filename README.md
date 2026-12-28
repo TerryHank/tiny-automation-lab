@@ -14,7 +14,7 @@
 
 **像素都一样，为什么一张照片能上传，另一张超大小？** [切换蓝底和白底示例](https://terryhank-studio.tender-mole-7796.chatgpt.site/#photos)，把两份 JPG 下载到本地，查看实际字节数。两张都是 295 × 413 像素。示例同时换了底色和压缩设置，大小差异不能只归因于换底。
 
-两个样例都可免费试。想用自己的图在电脑上操作，可看[离线版和定制服务的交付说明](https://github.com/TerryHank/tiny-automation-lab/discussions/4)。这里只讨论操作和结果，不用发送个人照片。
+上面的样例都可免费试。想用自己的图在电脑上操作，可在[一页工具间](https://yiyegongju.pages.dev/)按用途看样张、价格和使用限制。另有[离线版和定制服务的交付说明](https://github.com/TerryHank/tiny-automation-lab/discussions/4)。这里只讨论操作和结果，请勿发送个人照片。
 
 **8 页工单拆完还是 8 页，怎么会漏了一页？** [看原文件、拆分清单和四份实际输出](./page-check/)。把第 6 页错填成第 5 页，试试只核总页数能不能查出来。
 
